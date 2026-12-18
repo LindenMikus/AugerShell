@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Diff and merge algorithms, hunk and conflict models. No UI or OS APIs. -->
+</Project>

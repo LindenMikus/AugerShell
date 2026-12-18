@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AugerShell.App/AugerShell.App.csproj" />
+    <Project Path="src/AugerShell.Core/AugerShell.Core.csproj" />
+    <Project Path="src/AugerShell.Diff/AugerShell.Diff.csproj" />
+    <Project Path="src/AugerShell.Git/AugerShell.Git.csproj" />
+    <Project Path="src/AugerShell.Platform/AugerShell.Platform.csproj" />
+    <Project Path="src/AugerShell.Platform.Linux/AugerShell.Platform.Linux.csproj" />
+    <Project Path="src/AugerShell.Platform.Mac/AugerShell.Platform.Mac.csproj" />
+    <Project Path="src/AugerShell.Platform.Windows/AugerShell.Platform.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AugerShell.App.Tests/AugerShell.App.Tests.csproj" />
+    <Project Path="tests/AugerShell.Core.Tests/AugerShell.Core.Tests.csproj" />
+    <Project Path="tests/AugerShell.Diff.Tests/AugerShell.Diff.Tests.csproj" />
+    <Project Path="tests/AugerShell.Git.Tests/AugerShell.Git.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,16 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:res="using:AugerShell.App.Resources"
+        xmlns:vm="using:AugerShell.App.Features.MainWindow"
+        x:Class="AugerShell.App.Features.MainWindow.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="{x:Static res:Strings.MainWindow_Title}"
+        AutomationProperties.Name="{x:Static res:Strings.MainWindow_Title}"
+        Width="1000" Height="640"
+        MinWidth="480" MinHeight="320"
+        WindowStartupLocation="CenterScreen">
+  <TextBlock x:Name="PlaceholderText"
+             Text="{x:Static res:Strings.MainWindow_Placeholder}"
+             HorizontalAlignment="Center"
+             VerticalAlignment="Center" />
+</Window>

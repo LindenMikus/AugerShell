@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Windows implementations of the AugerShell.Platform interfaces. -->
+  <ItemGroup>
+    <ProjectReference Include="..\AugerShell.Platform\AugerShell.Platform.csproj" />
+  </ItemGroup>
+</Project>

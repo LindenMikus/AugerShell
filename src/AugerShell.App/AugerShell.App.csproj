@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Avalonia app: windows, views and view models (MVVM). Only App and Platform.* may use UI or OS APIs. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>AugerShell</AssemblyName>
+    <RootNamespace>AugerShell.App</RootNamespace>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <!-- Strings.resx holds the English text; translations become satellite assemblies. -->
+    <NeutralLanguage>en</NeutralLanguage>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Desktop" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <PackageReference Include="Avalonia.Fonts.Inter" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AugerShell.Core\AugerShell.Core.csproj" />
+    <ProjectReference Include="..\AugerShell.Platform\AugerShell.Platform.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- UI text lives in Strings.resx. The typed Strings class (Strings.Designer.cs) is regenerated on every build; do not edit it. -->
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <StronglyTypedFileName>Resources\Strings.Designer.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>AugerShell.App.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>Strings</StronglyTypedClassName>
+      <PublicClass>true</PublicClass>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!--
+    Strings.Designer.cs stays in the default Compile glob so tools that skip resource
+    generation (IDE design-time builds, dotnet format) still see the Strings class.
+    The generator adds the same file again, so keep a single copy before compiling.
+  -->
+  <Target Name="DeduplicateGeneratedStrings" AfterTargets="CoreResGen">
+    <ItemGroup>
+      <Compile Remove="Resources\Strings.Designer.cs" />
+      <Compile Include="Resources\Strings.Designer.cs" />
+    </ItemGroup>
+  </Target>
+</Project>
