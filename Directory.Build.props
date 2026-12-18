@@ -1,0 +1,13 @@
+<Project>
+  <!-- Shared settings for every project. P0-03 adds analyzer and code-style settings here. -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <!-- Target framework for every project (ADR-0001). -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+</Project>

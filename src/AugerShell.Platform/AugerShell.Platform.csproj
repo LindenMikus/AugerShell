@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Interfaces for platform services: file icons, reveal in file manager, preview, open with. -->
+</Project>

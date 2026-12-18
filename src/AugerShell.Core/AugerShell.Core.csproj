@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Commands, status cache, settings and the selection model. No UI or OS APIs. -->
+  <ItemGroup>
+    <ProjectReference Include="..\AugerShell.Git\AugerShell.Git.csproj" />
+    <ProjectReference Include="..\AugerShell.Diff\AugerShell.Diff.csproj" />
+    <ProjectReference Include="..\AugerShell.Platform\AugerShell.Platform.csproj" />
+  </ItemGroup>
+</Project>
