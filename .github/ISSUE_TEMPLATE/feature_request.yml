@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest something AugerShell should do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What you want to be able to do, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: tortoisegit
+    attributes:
+      label: TortoiseGit equivalent
+      description: If TortoiseGit has this, which command or dialog.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
